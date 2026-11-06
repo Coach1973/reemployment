@@ -1,14 +1,14 @@
 <!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
 .canvas{width:1920px;height:1080px;display:grid;grid-template-columns:1010px 910px;grid-template-rows:1080px}
 .left{padding:76px 70px 0 90px;position:relative}
-.pill{font-size:30px;padding:6px 26px}
+.pill{font-size:34px;padding:6px 26px}
 h1{font-size:112px;line-height:1.1;font-weight:900;margin:40px 0 28px}
 .course{font-size:40px;line-height:1.45;font-weight:700;color:#1F4F4A}
-.lead{font-size:30px;line-height:1.6;color:#4A5452;margin-top:22px}
-.strip{position:absolute;left:0;right:0;bottom:0;height:250px;background:#1F4F4A;color:#F6EFE4;padding:36px 70px 36px 90px;display:grid;grid-template-columns:1fr 170px;gap:30px;align-items:center}
-.money{font-size:36px;font-weight:700}
-.money .num{color:#FFD9A8;font-size:80px;vertical-align:-4px}
-.strip p{font-size:27px;line-height:1.45;color:#D5DCD8;margin-top:8px}.strip p b{color:#FFD9A8}
+.lead{font-size:34px;line-height:1.55;color:#4A5452;margin-top:22px}
+.strip{position:absolute;left:0;right:0;bottom:0;height:330px;background:#1F4F4A;color:#F6EFE4;padding:30px 50px 30px 90px;display:grid;grid-template-columns:1fr 200px;gap:26px;align-items:center}
+.money{font-size:38px;font-weight:700;white-space:nowrap}
+.money .num{color:#FFD9A8;font-size:68px;vertical-align:-4px}
+.strip p{font-size:33px;line-height:1.5;color:#D5DCD8;margin-top:8px}.strip p b{color:#FFD9A8}
 .qr{background:#fff;border-radius:16px;padding:10px}.qr img{width:100%}
 .right{display:grid;grid-template-rows:minmax(0,1fr) minmax(0,1fr);min-height:0;border-left:4px solid #1D2626}
 .day{display:grid;grid-template-columns:300px 1fr;background:#FFF8EE;min-height:0;overflow:hidden}
@@ -18,20 +18,20 @@ h1{font-size:112px;line-height:1.1;font-weight:900;margin:40px 0 28px}
 .d small{font-family:"Noto Sans TC";font-size:32px;font-weight:700;color:#4A5452;margin-left:14px;letter-spacing:.08em}
 .day h3{font-size:40px;font-weight:900;margin:14px 0 10px;white-space:nowrap}
 .day p{font-size:27px;line-height:1.5;color:#4A5452}.day p b{color:#1D2626}
-.right2{border-left:4px solid #1D2626;background:#F3E3D3;padding:56px 60px;display:flex;flex-direction:column;gap:24px}
+.right2{border-left:4px solid #1D2626;background:#F3E3D3;padding:44px 56px;display:flex;flex-direction:column;gap:22px}
 .tk{background:#FFF8EE;border:4px solid #1D2626;border-radius:24px;overflow:hidden;display:grid;grid-template-columns:330px 1fr}
 .tk .hd{background:#1F4F4A;color:#F6EFE4;padding:20px 26px;display:flex;flex-direction:column;justify-content:center}
 .tk.alt .hd{background:#C0441D}
-.tk .hd b{font-family:Fraunces,serif;font-size:88px;line-height:1;letter-spacing:-.03em}
-.tk .hd span{font-size:30px;font-weight:900;margin-top:6px}
-.tk .bd{padding:22px 26px;font-size:28px;line-height:1.5;display:flex;flex-direction:column;justify-content:center;border-left:4px dashed #1D2626}
-.tk .bd strong{font-size:36px}
-.pps{display:flex;flex-direction:column;gap:18px;margin-top:8px}
-.pp{display:flex;gap:22px;align-items:center}
-.pp img{width:120px;height:120px;border-radius:50%;object-fit:cover;border:5px solid #FFF8EE;box-shadow:0 0 0 3px #1D2626;background:#111}
-.pp b{font:900 38px/1.2 "Noto Serif TC",serif;display:block}
-.pp span{font-size:27px;color:#4A5452}
-.elig{margin-top:auto;border:3px dashed #1D2626;border-radius:20px;padding:18px 24px;font-size:27px;line-height:1.55;background:#FFF8EE}.elig b{display:block;font-size:30px;color:#C0441D}</style></head><body><div class="canvas">
+.tk .hd b{font-family:Fraunces,serif;font-size:80px;line-height:1;letter-spacing:-.03em}
+.tk .hd span{font-size:32px;font-weight:900;margin-top:6px}
+.tk .bd{padding:18px 26px;font-size:32px;line-height:1.5;display:flex;flex-direction:column;justify-content:center;border-left:4px dashed #1D2626}
+.tk .bd strong{font-size:40px}
+.pps{display:flex;flex-direction:row;gap:30px;margin-top:6px}
+.pp{display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center;flex:1}
+.pp img{width:190px;height:190px;flex:none;border-radius:50%;object-fit:cover;border:5px solid #FFF8EE;box-shadow:0 0 0 3px #1D2626;background:#111}
+.pp b{font:900 44px/1.2 "Noto Serif TC",serif;display:block}
+.pp span{font-size:30px;color:#4A5452;line-height:1.35;display:block}
+.elig{margin-top:auto;border:3px dashed #1D2626;border-radius:20px;padding:16px 24px;font-size:30px;line-height:1.5;background:#FFF8EE}.elig b{display:block;font-size:33px;color:#C0441D}</style></head><body><div class="canvas">
 <div class="left">
  <span class="pill">婦女再就業課程・零基礎・只用手機</span>
  <h1 class="serif">把你自己，<br>做成<span class="acc hl">一個品牌</span>。</h1>
