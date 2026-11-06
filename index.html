@@ -122,19 +122,13 @@ section{padding:110px 0}
 .disc .kicker{color:#FFB48F}
 .disc .sec-head .intro{color:#C9CFCB}
 .disc-grid{display:grid;grid-template-columns:420px 1fr;gap:64px;align-items:center}
-.record{aspect-ratio:1;border-radius:50%;position:relative;
-  background:repeating-radial-gradient(circle at 50% 50%,#121616 0 2px,#1b2121 2px 4px);box-shadow:0 30px 80px rgba(0,0,0,.45)}
-.record::after{content:"";position:absolute;inset:34%;border-radius:50%;background:var(--accent)}
-.record .label{position:absolute;inset:34%;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;font:900 22px/1.3 var(--serif)}
-.record .label small{font:700 20px/1.3 var(--sans);opacity:.9}
-.record .hole{position:absolute;left:50%;top:50%;width:14px;height:14px;margin:-7px;border-radius:50%;background:var(--ink);z-index:3}
 .tracks{list-style:none;margin:0;padding:0}
 .tracks li{display:grid;grid-template-columns:70px 1fr auto;gap:18px;align-items:baseline;padding:22px 0;border-bottom:1px solid rgba(246,239,228,.18)}
 .tracks .no{font:800 34px/1 var(--num);color:#FFB48F}
 .tracks h3{font-size:28px}
 .tracks p{margin:6px 0 0;color:#C9CFCB}
 .tracks .len{font-weight:700;color:var(--paper);white-space:nowrap;border:1px solid rgba(246,239,228,.4);padding:2px 14px;border-radius:999px}
-@media (max-width:900px){.disc-grid{grid-template-columns:1fr}.record{max-width:340px;margin:0 auto}.tracks li{grid-template-columns:56px 1fr}.tracks .len{grid-column:2;justify-self:start}}
+@media (max-width:900px){.disc-grid{grid-template-columns:1fr}.tracks li{grid-template-columns:56px 1fr}.tracks .len{grid-column:2;justify-self:start}}
 
 /* speakers */
 .sp{display:grid;grid-template-columns:repeat(2,1fr);gap:36px}
@@ -267,9 +261,28 @@ footer p{margin:0 0 6px}
 .t-body .map{display:inline-block;margin:14px 0 0 4px;font-weight:700;color:var(--accent-ink)}
 @media (max-width:980px){.tickets{grid-template-columns:1fr}}
 @media (max-width:560px){.ticket{grid-template-columns:1fr}.t-date{flex-direction:row;gap:14px;border-right:0;border-bottom:2px dashed var(--paper)}.t-date .d{margin:0}}
+
+/* ---- 2026-11-07 加圖＋洽詢列 ---- */
+.topbar{background:var(--ink);color:var(--paper);font-size:20px;line-height:1.5}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:6px 26px;align-items:center;justify-content:center;padding-top:10px;padding-bottom:10px}
+.topbar a{color:#FFD9A8;font-weight:700;text-decoration:none;border-bottom:1.5px solid rgba(255,217,168,.5)}
+.topbar b{color:#fff}
+.hero-side{display:grid;gap:20px}
+.hero-pic{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r);border:1.5px solid var(--ink)}
+.wide-pic{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:50% 30%;border-radius:var(--r);margin:0 0 44px}
+.cover{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:14px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+@media (max-width:900px){.cover{max-width:380px;margin:0 auto}}
 </style>
 </head>
 <body>
+
+<div class="topbar" role="region" aria-label="報名洽詢">
+  <div class="wrap">
+    <span>報名洽詢：<b>佩佩老師</b></span>
+    <span>電話 <a href="tel:0988004118">0988-004-118</a></span>
+    <span>LINE <a href="https://lin.ee/vyFqWVB" target="_blank" rel="noopener">lin.ee/vyFqWVB</a></span>
+  </div>
+</div>
 
 <nav class="nav" aria-label="主選單">
   <div class="wrap">
@@ -298,6 +311,8 @@ footer p{margin:0 0 6px}
       </div>
       <p class="hero-note">零基礎可以來・不用寫程式・符合資格上完課可申請 2 萬元・兩場內容相同，選一場參加</p>
     </div>
+    <div class="hero-side">
+      <img class="hero-pic" src="img/IMG-001.webp" alt="一位女性坐在窗邊木桌前，微笑著拿手機，桌上有筆記本和茶" width="1000" height="667" fetchpriority="high">
     <div class="dates" aria-label="上課場次">
       <div class="date">
         <div><span class="d">12/30</span><span class="w">星期三</span></div>
@@ -315,6 +330,7 @@ footer p{margin:0 0 6px}
         </div>
         <span class="stamp">台南</span>
       </div>
+    </div>
     </div>
   </div>
   <div class="ribbon">
@@ -334,6 +350,7 @@ footer p{margin:0 0 6px}
         <p class="intro">再就業最難的不是找不到工作，而是不知道怎麼介紹自己。這堂課把「我會什麼、我是誰」變成別人一眼看得懂、轉得出去的作品。</p>
       </div>
     </div>
+    <img class="wide-pic" src="img/IMG-002.webp" alt="三位不同年齡的女性圍著手機，開心地討論" width="1000" height="667" loading="lazy">
     <div class="why-grid">
       <div class="why-item"><div class="n">01</div><h3>你的經驗就是本錢</h3><p>帶孩子、照顧家人、經營家庭、過去的工作專長，都是個人 IP 的素材。先找出你最值得被記住的那一點。</p></div>
       <div class="why-item"><div class="n">02</div><h3>AI 幫你補上技術</h3><p>不會設計、不會剪片、不會寫程式都沒關係。Gemini 和手機上的 AI 工具，幫你把想法變成文案、圖片、影片和網頁。</p></div>
@@ -355,7 +372,7 @@ footer p{margin:0 0 6px}
 
     <article class="day">
       <div class="day-photo">
-        <img src="img/shi-crop.jpg" alt="施正益理事長" style="object-position:40% 15%">
+        <img src="img/IMG-003.webp" alt="桌面上的手機、照片、筆記本和相機，象徵個人品牌與內容創作" width="1000" height="667" loading="lazy" style="object-position:55% 50%">
         <span class="chip">第一堂・定位與內容</span>
         <span class="big">01</span>
       </div>
@@ -376,7 +393,7 @@ footer p{margin:0 0 6px}
 
     <article class="day">
       <div class="day-photo">
-        <img src="img/coach.jpg" alt="大樹教練吳大樹" style="object-position:50% 15%">
+        <img src="img/IMG-004.webp" alt="一位女性戴著耳機看手機，手機冒出發光的聲波" width="1000" height="667" loading="lazy" style="object-position:55% 50%">
         <span class="chip">第二堂・動手做作品</span>
         <span class="big">02</span>
       </div>
@@ -406,10 +423,7 @@ footer p{margin:0 0 6px}
       </div>
     </div>
     <div class="disc-grid">
-      <div class="record" role="img" aria-label="唱片造型插圖：我的個人品牌專輯">
-        <div class="label">我的<br>個人品牌<small>Side A・B</small></div>
-        <span class="hole"></span>
-      </div>
+      <img class="cover" src="img/IMG-005.webp" alt="復古風格專輯封面：女性側臉、橘色太陽和手機輪廓，主題是我的個人品牌專輯" width="1000" height="1000" loading="lazy">
       <ol class="tracks">
         <li><span class="no">A1</span><div><h3>一句定位</h3><p>你是誰、幫誰、解決什麼，一句話講清楚。</p></div><span class="len">施正益</span></li>
         <li><span class="no">A2</span><div><h3>自我介紹與貼文文案</h3><p>Gemini 陪你寫，求職、接案、社群都能用。</p></div><span class="len">施正益</span></li>
@@ -638,7 +652,7 @@ footer p{margin:0 0 6px}
   <div class="wrap">
     <div><h4>想了解如何申請</h4><p>佩佩 <a href="tel:0988004118">0988-004-118</a></p><p>珊珊 <a href="tel:0968248678">0968-248-678</a></p><p>LINE 官方帳號 <a href="https://line.me/R/ti/p/@701ohlly" target="_blank" rel="noopener">@701ohlly</a></p></div>
     <div><h4>補助諮詢</h4><p>台灣就業通免付費客服 <a href="tel:0800777888">0800-777-888</a></p><p><a href="https://event.bymyway.com/curated/women-reepmployment/" target="_blank" rel="noopener">婦女再就業補助說明 ↗</a></p></div>
-    <div><h4>講師</h4><p><a href="https://event.bymyway.com/curated/shi-zheng-yi/" target="_blank" rel="noopener">施正益 ↗</a></p><p><a href="https://event.bymyway.com/curated/coachwu/" target="_blank" rel="noopener">大樹教練 ↗</a></p><p>本網頁由 TAVA AI 製作</p></div>
+    <div><h4>講師</h4><p><a href="https://event.bymyway.com/curated/shi-zheng-yi/" target="_blank" rel="noopener">施正益 ↗</a></p><p><a href="https://event.bymyway.com/curated/coachwu/" target="_blank" rel="noopener">大樹教練 ↗</a></p><p><a href="https://www.tava-ai.com/" target="_blank" rel="noopener">本網頁由 TAVA AI 製作</a></p></div>
   </div>
 </footer>
 
@@ -657,7 +671,7 @@ footer p{margin:0 0 6px}
 
 <script>
 const API='https://event.bymyway.com/api/register';
-const SLUG='women-ip-ai-1230';
+const SLUG='reemployment';
 const LINE_ID='@701ohlly';
 const SMS='0988004118';
 const COUNTIES=['臺北市','新北市','基隆市','宜蘭縣','花蓮縣','金門縣','連江縣','桃園市','新竹縣','新竹市','苗栗縣','臺中市','彰化縣','南投縣','雲林縣','嘉義縣','嘉義市','臺南市','高雄市','屏東縣','澎湖縣','臺東縣'];
@@ -686,7 +700,7 @@ form.addEventListener('submit',e=>{
   const data={};new FormData(form).forEach((v,k)=>{v=String(v).trim();if(!v)return;data[k]=data[k]?data[k]+'、'+v:v});
   data['送出時間']=new Date().toLocaleString('zh-TW');
   const text='【報名】女性個人 IP 打造與 AI 製作網頁和主題曲\n'+Object.entries(data).map(([k,v])=>k+'：'+v).join('\n');
-  fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({slug:SLUG,name:data['姓名'],phone:data['手機'],company:data['場次']||'',note:text})}).catch(()=>{});
+  fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({slug:SLUG,name:data['姓名'],phone:data['手機'],company:data['場次']||'',source:'reemployment',note:text})}).catch(()=>{});
   document.getElementById('summary').textContent=text;
   document.getElementById('lineBtn').href='https://line.me/R/oaMessage/'+LINE_ID+'/?'+encodeURIComponent(text);
   const sep=/iPhone|iPad|Mac/.test(navigator.userAgent)?'&':'?';
