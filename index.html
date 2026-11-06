@@ -1,0 +1,703 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>女性個人 IP 打造 × AI 製作網頁和主題曲｜婦女再就業課程 12/30 高雄・01/03 台南</title>
+<meta name="description" content="婦女再就業課程，12/30（三）高雄場、01/03（日）台南場，9:00–18:00 一天學完：施正益教你個人 IP 定位與 Gemini 文案、作圖、影片、平台經營；大樹教練帶你只用手機做出自己的網頁和主題曲。符合資格者上完課可申請 2 萬元。">
+<meta property="og:title" content="12/30 高雄・01/03 台南｜女性個人 IP 打造 × AI 製作網頁和主題曲">
+<meta property="og:description" content="一天，把你自己做成一個品牌：IP 定位、Gemini 文案作圖影片、一個網頁、一首主題曲。符合資格可申請 2 萬元。">
+<meta property="og:image" content="edm-v2-horizontal.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@500;700;900&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F6EFE4; --paper-2:#EFE5D6; --ink:#1D2626; --ink-2:#4A5452;
+  --teal:#1F4F4A; --teal-2:#173C38; --accent:#D2552C; --accent-ink:#A63D1B;
+  --gold:#C99A3B; --line:rgba(29,38,38,.16);
+  --serif:"Noto Serif TC",serif; --sans:"Noto Sans TC","Noto Sans CJK TC",sans-serif; --num:"Fraunces","Noto Serif TC",serif;
+  --wrap:1180px; --r:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 20px/1.8 var(--sans);
+  background-image:radial-gradient(rgba(29,38,38,.045) 1px,transparent 1px);background-size:4px 4px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:var(--serif);margin:0;line-height:1.25;letter-spacing:.01em}
+p{margin:0 0 1em}
+.kicker{font:700 20px/1.4 var(--sans);letter-spacing:.18em;color:var(--accent-ink)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(246,239,228,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:22px;min-height:72px}
+.brand{font:900 22px/1.2 var(--serif);text-decoration:none;white-space:nowrap}
+.brand span{color:var(--accent)}
+.nav ul{display:flex;gap:6px;list-style:none;margin:0 0 0 auto;padding:0}
+.nav ul a{display:block;padding:8px 14px;text-decoration:none;font-size:20px;border-radius:999px}
+.nav ul a:hover{background:var(--paper-2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:12px 28px;border-radius:999px;
+  font:700 20px/1.2 var(--sans);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s ease,background .15s ease}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-ink)}
+.btn-ghost{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn-ghost:hover{background:var(--ink);color:var(--paper)}
+.btn-line{background:#06C755;color:#fff}
+.nav .btn{min-height:48px;padding:8px 22px}
+@media (max-width:980px){.nav ul{display:none}.nav .btn{margin-left:auto}}
+
+/* hero */
+.hero{padding:72px 0 40px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
+.tag{display:inline-flex;gap:10px;align-items:center;padding:6px 18px;border:1.5px solid var(--teal);border-radius:999px;color:var(--teal);font-weight:700;font-size:20px}
+.hero h1{font-size:clamp(46px,6.4vw,90px);font-weight:900;line-height:1.08;margin:26px 0 24px;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--accent);position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.12em;background:var(--gold);opacity:.55;z-index:-1}
+.hero .course{font:700 clamp(22px,2.3vw,30px)/1.5 var(--serif);color:var(--teal);margin-bottom:18px}
+.hero .lead{font-size:22px;color:var(--ink-2);max-width:34em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.hero-note{margin-top:18px;color:var(--ink-2);font-size:20px}
+
+/* date diptych */
+.dates{display:grid;grid-template-rows:1fr 1fr;border:1.5px solid var(--ink);border-radius:var(--r);overflow:hidden;background:#fff8ee}
+.date{display:grid;grid-template-columns:1fr;gap:10px;padding:24px 28px;position:relative}
+.date+.date{border-top:1.5px dashed var(--ink)}
+.date .d{font:800 clamp(64px,7vw,92px)/.9 var(--num);letter-spacing:-.03em;color:var(--teal)}
+.date:nth-child(2) .d{color:var(--accent)}
+.date .w{font:700 20px/1.3 var(--sans);display:inline-block;margin-left:12px;color:var(--ink-2);letter-spacing:.1em}
+.date h3{font-size:24px;margin-bottom:6px}
+.date p{margin:0;color:var(--ink-2);font-size:20px;line-height:1.55}
+.date .who{display:inline-block;margin-top:10px;font-weight:700;color:var(--ink)}
+.stamp{position:absolute;right:16px;top:14px;font:700 20px/1 var(--sans);color:var(--paper);background:var(--ink);padding:6px 12px;border-radius:6px}
+
+/* ribbon */
+.ribbon{background:var(--teal);color:var(--paper);margin-top:56px}
+.ribbon .wrap{display:flex;flex-wrap:wrap;gap:14px 40px;padding-top:22px;padding-bottom:22px;align-items:center;justify-content:space-between}
+.ribbon b{color:#FFD9A8;font-family:var(--num);font-size:30px;margin:0 4px}
+.ribbon a{font-weight:700;color:#FFD9A8}
+
+section{padding:110px 0}
+.sec-head{display:grid;grid-template-columns:260px 1fr;gap:40px;margin-bottom:56px;align-items:start}
+.sec-head h2{font-size:clamp(36px,4.6vw,60px);font-weight:900}
+.sec-head .intro{color:var(--ink-2);font-size:22px;margin-top:18px;max-width:36em}
+@media (max-width:860px){.sec-head{grid-template-columns:1fr;gap:10px}}
+
+/* why */
+.why{background:var(--paper-2)}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1.5px solid var(--ink)}
+.why-item{padding:30px 30px 10px 0}
+.why-item+.why-item{padding-left:30px;border-left:1px solid var(--line)}
+.why-item .n{font:800 56px/1 var(--num);color:var(--accent)}
+.why-item h3{font-size:28px;margin:14px 0 12px}
+.why-item p{color:var(--ink-2)}
+.quote{margin-top:60px;font:700 clamp(28px,3.4vw,44px)/1.5 var(--serif);max-width:22em}
+.quote span{color:var(--accent)}
+
+/* days */
+.day{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:start;padding:56px 0;border-top:1.5px solid var(--ink)}
+.day:last-child{border-bottom:1.5px solid var(--ink)}
+.day-photo{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;background:#111}
+.day-photo img{width:100%;height:100%;object-fit:cover}
+.day-photo .big{position:absolute;left:18px;bottom:6px;font:800 clamp(80px,10vw,140px)/1 var(--num);color:#fff;letter-spacing:-.04em;text-shadow:0 4px 30px rgba(0,0,0,.4)}
+.day-photo .chip{position:absolute;left:18px;top:18px;background:var(--paper);color:var(--ink);font-weight:700;padding:6px 16px;border-radius:999px}
+.day h3{font-size:clamp(32px,3.6vw,46px);font-weight:900;margin:14px 0 14px}
+.day .by{font-size:22px;color:var(--ink-2);margin-bottom:24px}
+.day .by b{color:var(--ink)}
+.mods{list-style:none;padding:0;margin:0 0 28px;counter-reset:m}
+.mods li{counter-increment:m;display:grid;grid-template-columns:64px 1fr;gap:6px 14px;padding:18px 0;border-bottom:1px solid var(--line)}
+.mods li::before{content:counter(m,decimal-leading-zero);font:800 30px/1.3 var(--num);color:var(--teal);grid-row:span 2}
+.mods b{font-size:23px;font-family:var(--serif)}
+.mods span{color:var(--ink-2)}
+.take{background:var(--teal);color:var(--paper);border-radius:var(--r);padding:22px 26px}
+.take b{color:#FFD9A8}
+@media (max-width:900px){.day{grid-template-columns:1fr;gap:28px}.day-photo{aspect-ratio:4/3}}
+
+/* tracklist (unconventional) */
+.disc{background:var(--ink);color:var(--paper)}
+.disc .kicker{color:#FFB48F}
+.disc .sec-head .intro{color:#C9CFCB}
+.disc-grid{display:grid;grid-template-columns:420px 1fr;gap:64px;align-items:center}
+.record{aspect-ratio:1;border-radius:50%;position:relative;
+  background:repeating-radial-gradient(circle at 50% 50%,#121616 0 2px,#1b2121 2px 4px);box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.record::after{content:"";position:absolute;inset:34%;border-radius:50%;background:var(--accent)}
+.record .label{position:absolute;inset:34%;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;font:900 22px/1.3 var(--serif)}
+.record .label small{font:700 20px/1.3 var(--sans);opacity:.9}
+.record .hole{position:absolute;left:50%;top:50%;width:14px;height:14px;margin:-7px;border-radius:50%;background:var(--ink);z-index:3}
+.tracks{list-style:none;margin:0;padding:0}
+.tracks li{display:grid;grid-template-columns:70px 1fr auto;gap:18px;align-items:baseline;padding:22px 0;border-bottom:1px solid rgba(246,239,228,.18)}
+.tracks .no{font:800 34px/1 var(--num);color:#FFB48F}
+.tracks h3{font-size:28px}
+.tracks p{margin:6px 0 0;color:#C9CFCB}
+.tracks .len{font-weight:700;color:var(--paper);white-space:nowrap;border:1px solid rgba(246,239,228,.4);padding:2px 14px;border-radius:999px}
+@media (max-width:900px){.disc-grid{grid-template-columns:1fr}.record{max-width:340px;margin:0 auto}.tracks li{grid-template-columns:56px 1fr}.tracks .len{grid-column:2;justify-self:start}}
+
+/* speakers */
+.sp{display:grid;grid-template-columns:repeat(2,1fr);gap:36px}
+.sp-card{background:#fff8ee;border:1.5px solid var(--ink);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.sp-top{display:grid;grid-template-columns:200px 1fr;gap:0}
+.sp-top img{width:100%;height:100%;min-height:280px;object-fit:cover;object-position:left top;background:#111}
+.sp-top .meta{padding:26px 26px 20px}
+.sp-top .role{font-weight:700;color:var(--accent-ink);font-size:20px}
+.sp-top h3{font-size:40px;font-weight:900;margin:6px 0 10px}
+.sp-top .motto{font:700 22px/1.6 var(--serif);color:var(--teal)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1.5px solid var(--ink);border-bottom:1px solid var(--line)}
+.stats div{padding:16px 18px}
+.stats div+div{border-left:1px solid var(--line)}
+.stats b{display:block;font:800 36px/1.1 var(--num);color:var(--teal)}
+.stats span{font-size:20px;color:var(--ink-2);line-height:1.4;display:block}
+.sp-body{padding:24px 26px 28px;flex:1;display:flex;flex-direction:column}
+.sp-body ul{margin:0 0 20px;padding-left:1.1em}
+.sp-body li{margin-bottom:8px}
+.sp-body .more{margin-top:auto;font-weight:700;color:var(--accent-ink)}
+@media (max-width:1000px){.sp{grid-template-columns:1fr}}
+@media (max-width:560px){.sp-top{grid-template-columns:1fr}.sp-top img{aspect-ratio:4/3;min-height:0}.stats{grid-template-columns:1fr}.stats div+div{border-left:0;border-top:1px solid var(--line)}}
+
+/* subsidy */
+.sub{background:var(--paper-2)}
+.sub-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.money{background:var(--teal);color:var(--paper);border-radius:var(--r);padding:36px}
+.money .row{display:flex;align-items:baseline;gap:16px;padding:18px 0;border-bottom:1px solid rgba(246,239,228,.2)}
+.money .row b{font:800 64px/1 var(--num);color:#FFD9A8;min-width:3.2ch}
+.money .row b small{font:700 26px var(--serif)}
+.money .total{margin-top:20px;font:700 26px/1.5 var(--serif)}
+.money .total b{color:#FFD9A8;font-family:var(--num);font-size:44px}
+.cond{list-style:none;padding:0;margin:0}
+.cond li{display:grid;grid-template-columns:56px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.cond .c{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;font:800 24px var(--num)}
+.cond b{font-family:var(--serif);font-size:23px;display:block}
+.cond span{color:var(--ink-2)}
+.ok{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px}
+.ok span{border:1px solid var(--teal);color:var(--teal);border-radius:999px;padding:4px 16px;font-size:20px}
+.fine{color:var(--ink-2);font-size:20px;margin-top:22px}
+@media (max-width:900px){.sub-grid{grid-template-columns:1fr}}
+
+/* edm */
+.edm-grid{display:grid;grid-template-columns:4fr 7fr;gap:36px;align-items:start}
+.edm-card{background:#fff8ee;border:1.5px solid var(--ink);border-radius:var(--r);padding:18px}
+.edm-card img{border-radius:10px;width:100%;box-shadow:0 10px 30px rgba(0,0,0,.12)}
+.edm-card .cap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin-top:16px}
+.edm-card .cap b{font-family:var(--serif);font-size:23px}
+.edm-card .cap span{display:block;color:var(--ink-2);font-size:20px;line-height:1.5}
+.share{margin-top:36px;border:1.5px dashed var(--ink);border-radius:var(--r);padding:26px 28px;background:#fff8ee}
+.share p{margin:0 0 16px;color:var(--ink-2)}
+@media (max-width:900px){.edm-grid{grid-template-columns:1fr}}
+
+/* faq */
+.faq details{border-top:1px solid var(--line);padding:6px 0}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;padding:18px 0;font:700 24px/1.5 var(--serif)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--accent);flex:none}
+.faq details[open] summary::after{content:"－"}
+.faq details p{color:var(--ink-2);max-width:46em}
+
+/* form */
+.signup{background:var(--teal);color:var(--paper)}
+.signup .kicker{color:#FFB48F}
+.signup .sec-head .intro{color:#D5DCD8}
+.form-wrap{display:grid;grid-template-columns:1fr 1.3fr;gap:56px}
+.form-side h3{font-size:34px;margin-bottom:18px}
+.form-side dl{margin:0}
+.form-side dt{font-weight:700;color:#FFD9A8;margin-top:18px}
+.form-side dd{margin:0}
+form.card{background:var(--paper);color:var(--ink);border-radius:var(--r);padding:34px;box-shadow:0 30px 70px rgba(0,0,0,.25)}
+.f{margin-bottom:22px}
+.f label,.f legend{display:block;font-weight:700;margin-bottom:8px;font-size:20px}
+.f .req{color:var(--accent-ink)}
+.f input[type=text],.f input[type=tel],.f select,.f textarea{width:100%;font:400 20px/1.4 var(--sans);padding:14px 16px;border:1.5px solid #9AA29F;border-radius:12px;background:#fff;color:var(--ink);min-height:56px}
+.f textarea{min-height:110px}
+.f input:focus,.f select:focus,.f textarea:focus{border-color:var(--teal);outline:3px solid rgba(31,79,74,.25);outline-offset:0}
+.f input[aria-invalid=true]{border-color:#B3261E}
+.err{color:#B3261E;font-weight:700;display:none;margin-top:6px;font-size:20px}
+.err.show{display:block}
+fieldset{border:0;margin:0;padding:0}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opts label{display:flex;align-items:center;gap:10px;font-weight:500;border:1.5px solid #9AA29F;border-radius:999px;padding:10px 18px;cursor:pointer;min-height:52px;margin:0;background:#fff}
+.opts input{width:22px;height:22px;accent-color:var(--teal)}
+.opts label:has(input:checked){border-color:var(--teal);background:#E3EEEB}
+.agree{display:flex;gap:12px;align-items:flex-start;font-size:20px;margin:10px 0 24px}
+.agree input{width:24px;height:24px;margin-top:6px;accent-color:var(--teal);flex:none}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media (max-width:900px){.form-wrap{grid-template-columns:1fr}.two{grid-template-columns:1fr}form.card{padding:24px}}
+
+/* done modal */
+.modal{position:fixed;inset:0;background:rgba(10,16,16,.6);display:none;align-items:center;justify-content:center;z-index:50;padding:20px}
+.modal.on{display:flex}
+.modal-in{background:var(--paper);border-radius:var(--r);max-width:560px;width:100%;padding:34px;max-height:90vh;overflow:auto}
+.modal-in h3{font-size:32px;margin-bottom:12px}
+.modal-in pre{white-space:pre-wrap;font:400 20px/1.6 var(--sans);background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin:16px 0}
+.modal-in .btn{width:100%;margin-top:12px}
+
+footer{background:var(--ink);color:#C9CFCB;padding:56px 0 120px}
+footer .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+footer h4{font:700 22px var(--serif);color:var(--paper);margin:0 0 10px}
+footer a{color:#FFD9A8}
+footer p{margin:0 0 6px}
+@media (max-width:860px){footer .wrap{grid-template-columns:1fr}}
+
+.fab{position:fixed;right:20px;bottom:20px;z-index:30;box-shadow:0 12px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity .2s ease}
+.fab.show{opacity:1;pointer-events:auto}
+
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  section{padding:80px 0}
+  .why-grid{grid-template-columns:1fr}
+  .why-item,.why-item+.why-item{padding:26px 0 6px;border-left:0}
+  .why-item+.why-item{border-top:1px solid var(--line)}
+}
+@media (max-width:520px){.wrap{padding:0 20px}.brand{font-size:20px}.nav .btn{padding:8px 16px}}
+
+/* tickets */
+.sess{padding-top:20px}
+.tickets{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.ticket{display:grid;grid-template-columns:200px 1fr;background:#fff8ee;border:1.5px solid var(--ink);border-radius:var(--r);overflow:hidden}
+.t-date{background:var(--teal);color:var(--paper);display:flex;flex-direction:column;justify-content:center;align-items:center;padding:24px;border-right:2px dashed var(--paper);font-weight:700}
+.t-date.alt{background:var(--accent)}
+.t-date .d{font:800 60px/1 var(--num);letter-spacing:-.03em;margin-bottom:8px}
+.t-body{padding:28px 30px}
+.t-body h3{font-size:38px;font-weight:900;margin-bottom:12px}
+.t-body dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:0 0 22px}
+.t-body dt{font-weight:700;color:var(--accent-ink)}
+.t-body dd{margin:0}
+.t-body .map{display:inline-block;margin:14px 0 0 4px;font-weight:700;color:var(--accent-ink)}
+@media (max-width:980px){.tickets{grid-template-columns:1fr}}
+@media (max-width:560px){.ticket{grid-template-columns:1fr}.t-date{flex-direction:row;gap:14px;border-right:0;border-bottom:2px dashed var(--paper)}.t-date .d{margin:0}}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="主選單">
+  <div class="wrap">
+    <a class="brand" href="#top">女性個人 IP <span>×</span> AI</a>
+    <ul>
+      <li><a href="#days">學什麼</a></li><li><a href="#sessions">場次</a></li>
+      <li><a href="#speakers">講師</a></li>
+      <li><a href="#subsidy">補助</a></li>
+      <li><a href="#edm">EDM 下載</a></li>
+      <li><a href="#faq">常見問題</a></li>
+    </ul>
+    <a class="btn btn-primary" href="#signup">立即報名</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tag">婦女再就業課程・高雄／台南</span>
+      <h1>把你自己，<br>做成<em>一個品牌</em>。</h1>
+      <p class="course">《女性個人 IP 打造與 AI 製作網頁和主題曲》</p>
+      <p class="lead">離開職場不是空白，是你累積了一身別人沒有的故事。一天的課，先找到你的定位、學會用 Gemini 寫文案、作圖、做影片；再只用手機，做出一個屬於你的網頁和一首你的主題曲。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#signup">我要報名</a>
+        <a class="btn btn-ghost" href="#days">先看一天學什麼</a>
+      </div>
+      <p class="hero-note">零基礎可以來・不用寫程式・符合資格上完課可申請 2 萬元・兩場內容相同，選一場參加</p>
+    </div>
+    <div class="dates" aria-label="上課場次">
+      <div class="date">
+        <div><span class="d">12/30</span><span class="w">星期三</span></div>
+        <div>
+          <h3>高雄場</h3>
+          <p>9:00 – 18:00<br>地點確認中，公布後通知</p>
+        </div>
+        <span class="stamp">高雄</span>
+      </div>
+      <div class="date">
+        <div><span class="d">01/03</span><span class="w">星期日</span></div>
+        <div>
+          <h3>台南場</h3>
+          <p>9:00 – 18:00<br>以登企業會議室・安通路四段46號</p>
+        </div>
+        <span class="stamp">台南</span>
+      </div>
+    </div>
+  </div>
+  <div class="ribbon">
+    <div class="wrap">
+      <div>勞動部婦女再就業計畫：符合資格上完課可領 <b>2萬</b>，就業或創業再領 <b>1萬</b></div>
+      <a href="https://event.bymyway.com/curated/women-reepmployment/" target="_blank" rel="noopener">30 秒測我符不符合 ↗</a>
+    </div>
+  </div>
+</header>
+
+<section class="why" aria-labelledby="why-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">為什麼是你</p>
+      <div>
+        <h2 id="why-h">重新出發的人，最需要被看見。</h2>
+        <p class="intro">再就業最難的不是找不到工作，而是不知道怎麼介紹自己。這堂課把「我會什麼、我是誰」變成別人一眼看得懂、轉得出去的作品。</p>
+      </div>
+    </div>
+    <div class="why-grid">
+      <div class="why-item"><div class="n">01</div><h3>你的經驗就是本錢</h3><p>帶孩子、照顧家人、經營家庭、過去的工作專長，都是個人 IP 的素材。先找出你最值得被記住的那一點。</p></div>
+      <div class="why-item"><div class="n">02</div><h3>AI 幫你補上技術</h3><p>不會設計、不會剪片、不會寫程式都沒關係。Gemini 和手機上的 AI 工具，幫你把想法變成文案、圖片、影片和網頁。</p></div>
+      <div class="why-item"><div class="n">03</div><h3>課程結束就能用</h3><p>不是聽懂就好。下課時，你手上有定位、有內容、有網頁、有一首自己的歌，隔天就能拿去找工作、接案或開店。</p></div>
+    </div>
+    <p class="quote">不是聽懂就好，<br>是<span>當天就做出一個屬於你的東西</span>。</p>
+  </div>
+</section>
+
+<section id="days" aria-labelledby="days-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">一天學什麼</p>
+      <div>
+        <h2 id="days-h">早上找到你是誰，<br>下午把你做出來。</h2>
+        <p class="intro">兩位講師接力上課：施正益負責「定位與內容」，大樹教練負責「動手做作品」。9:00 到 18:00 一天學完，就是一套完整的個人品牌。高雄、台南兩場內容相同。</p>
+      </div>
+    </div>
+
+    <article class="day">
+      <div class="day-photo">
+        <img src="img/shi-crop.jpg" alt="施正益理事長" style="object-position:40% 15%">
+        <span class="chip">第一堂・定位與內容</span>
+        <span class="big">01</span>
+      </div>
+      <div>
+        <p class="kicker">講師 施正益</p>
+        <h3>個人 IP 定位 × Gemini 全套內容術</h3>
+        <p class="by"><b>施正益</b>・彰化縣網路購物服務人員職業工會理事長、Google 第 10 級在地嚮導團隊導師</p>
+        <ol class="mods">
+          <li><b>個人 IP 定位</b><span>找出你的專長、故事和想服務的人，寫成一句別人記得住的自我介紹。</span></li>
+          <li><b>Gemini 寫文案</b><span>自我介紹、貼文、產品介紹、求職自傳，跟 Gemini 對話就寫得出來。</span></li>
+          <li><b>Gemini 作圖</b><span>用一段描述做出形象圖、貼文圖、商品圖，不用會設計軟體。</span></li>
+          <li><b>Gemini 運用製作影片</b><span>把照片和文字變成短影音，做出能發在社群的第一支作品。</span></li>
+          <li><b>平台經營教學</b><span>Facebook、Instagram、LINE、Google 地圖，各平台怎麼發、怎麼讓人找到你。</span></li>
+        </ol>
+        <div class="take">這一堂帶走：<b>一句定位</b>、<b>一組自我介紹文案</b>、<b>你的形象圖與第一支短影音</b>。</div>
+      </div>
+    </article>
+
+    <article class="day">
+      <div class="day-photo">
+        <img src="img/coach.jpg" alt="大樹教練吳大樹" style="object-position:50% 15%">
+        <span class="chip">第二堂・動手做作品</span>
+        <span class="big">02</span>
+      </div>
+      <div>
+        <p class="kicker">講師 大樹教練</p>
+        <h3>零基礎，只用手機做出你的網頁和主題曲</h3>
+        <p class="by"><b>大樹教練 吳大樹</b>・大樹教育顧問創辦人、AI 百人導師團隊發起人</p>
+        <ol class="mods">
+          <li><b>零基礎學 AI，直接動手</b><span>不用電腦、不用寫程式、不用懂技術，你口袋那支手機就是全部的工具。</span></li>
+          <li><b>現場做一個你的網頁</b><span>把第一堂寫好的定位和文案放進去，當場生出能用手機打開、能傳給別人看的網頁。</span></li>
+          <li><b>做一首你的主題曲</b><span>把想說的話打進手機、選個曲風，幾分鐘後變成一首有旋律、有人聲的歌，放進網頁和影片。</span></li>
+          <li><b>網頁、歌、影片串起來</b><span>一個連結就把你的故事、作品和聯絡方式全部交出去，找工作、接案、開店都用得上。</span></li>
+        </ol>
+        <div class="take">這一堂帶走：<b>一個屬於你的網頁</b>、<b>一首你的主題曲</b>，全部存在你自己的手機裡。</div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="disc" aria-labelledby="disc-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">結業作品</p>
+      <div>
+        <h2 id="disc-h">下課時，你會有一張<br>屬於自己的專輯。</h2>
+        <p class="intro">每一首都是你親手做的作品。下課那一刻，就能分享給家人朋友、未來的老闆或第一位客人。</p>
+      </div>
+    </div>
+    <div class="disc-grid">
+      <div class="record" role="img" aria-label="唱片造型插圖：我的個人品牌專輯">
+        <div class="label">我的<br>個人品牌<small>Side A・B</small></div>
+        <span class="hole"></span>
+      </div>
+      <ol class="tracks">
+        <li><span class="no">A1</span><div><h3>一句定位</h3><p>你是誰、幫誰、解決什麼，一句話講清楚。</p></div><span class="len">施正益</span></li>
+        <li><span class="no">A2</span><div><h3>自我介紹與貼文文案</h3><p>Gemini 陪你寫，求職、接案、社群都能用。</p></div><span class="len">施正益</span></li>
+        <li><span class="no">A3</span><div><h3>形象圖與第一支短影音</h3><p>不用會設計、剪輯，作品直接發上平台。</p></div><span class="len">施正益</span></li>
+        <li><span class="no">B1</span><div><h3>你的個人網頁</h3><p>手機就能打開，一個連結把你介紹完。</p></div><span class="len">大樹教練</span></li>
+        <li><span class="no">B2</span><div><h3>你的主題曲</h3><p>一句心裡話，變成一首真的能播放的歌。</p></div><span class="len">大樹教練</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="sess" id="sessions" aria-labelledby="se-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">上課場次</p>
+      <div>
+        <h2 id="se-h">高雄、台南各一場，<br>選離你近的那一天。</h2>
+        <p class="intro">兩場課程內容相同，都是 9:00 到 18:00 一整天，中午休息。座位有限，額滿為止。</p>
+      </div>
+    </div>
+    <div class="tickets">
+      <article class="ticket">
+        <div class="t-date"><span class="d">12/30</span><span>星期三</span></div>
+        <div class="t-body"><h3>高雄場</h3><dl><dt>時間</dt><dd>9:00 – 18:00</dd><dt>地點</dt><dd>確認中，公布後第一時間通知已報名的你</dd></dl><a class="btn btn-primary" href="#signup" data-session="12/30（三）高雄場">報名高雄場</a></div>
+      </article>
+      <article class="ticket">
+        <div class="t-date alt"><span class="d">01/03</span><span>星期日</span></div>
+        <div class="t-body"><h3>台南場</h3><dl><dt>時間</dt><dd>9:00 – 18:00</dd><dt>地點</dt><dd>以登企業會議室<br>安通路四段46號</dd></dl><a class="btn btn-primary" href="#signup" data-session="01/03（日）台南場">報名台南場</a><a class="map" href="https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%AE%89%E9%80%9A%E8%B7%AF%E5%9B%9B%E6%AE%B546%E8%99%9F" target="_blank" rel="noopener">在 Google 地圖開啟 ↗</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="speakers" aria-labelledby="sp-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">講師介紹</p>
+      <div>
+        <h2 id="sp-h">兩位老師，<br>一位教你被看見，一位帶你做出來。</h2>
+      </div>
+    </div>
+    <div class="sp">
+      <article class="sp-card">
+        <div class="sp-top">
+          <img src="img/shi-crop.jpg" alt="施正益理事長照片" loading="lazy">
+          <div class="meta">
+            <p class="role">第一堂・個人 IP 與 Gemini</p>
+            <h3>施正益</h3>
+            <p class="motto">讓好店被看見的人。用一則真誠評論、一張好照片，把客人帶進店門口。</p>
+          </div>
+        </div>
+        <div class="stats">
+          <div><b>第10級</b><span>Google 在地嚮導最高等級</span></div>
+          <div><b>1.4億</b><span>地圖照片影片評論總瀏覽</span></div>
+          <div><b>26年</b><span>網路行銷經驗（本人自述）</span></div>
+        </div>
+        <div class="sp-body">
+          <ul>
+            <li>彰化縣網路購物服務人員職業工會 理事長</li>
+            <li>Google 第 10 級在地嚮導團隊導師，大師級攝影師、評論家、原創者</li>
+            <li>TTQS 網路行銷課程講師、時間旅人文創商店創辦人</li>
+            <li>專長：直播主孵化、AI 工具教學、地圖行銷、360 環景影片、商業設計</li>
+          </ul>
+          <p>長期替 SOHO 族、網拍賣家、在地小店找到被看見的方法。這一次，他把同一套功夫教給想重新出發的女性：先定位，再用 Gemini 把內容做出來，放到對的平台上。</p>
+          <a class="more" href="https://event.bymyway.com/curated/shi-zheng-yi/" target="_blank" rel="noopener">看施正益完整介紹 ↗</a>
+        </div>
+      </article>
+
+      <article class="sp-card">
+        <div class="sp-top">
+          <img src="img/coach.jpg" alt="大樹教練吳大樹照片" loading="lazy" style="object-position:50% 10%">
+          <div class="meta">
+            <p class="role">第二堂・手機做網頁與主題曲</p>
+            <h3>大樹教練</h3>
+            <p class="motto">用三歲小孩都聽得懂的話，講 AI。把複雜的事，講得很簡單。</p>
+          </div>
+        </div>
+        <div class="stats">
+          <div><b>27年</b><span>教育訓練資歷</span></div>
+          <div><b>6,000+</b><span>場演講場次</span></div>
+          <div><b>10萬+</b><span>人次受益學員</span></div>
+        </div>
+        <div class="sp-body">
+          <ul>
+            <li>大樹教育顧問 創辦人、海餅乾俱樂部 創辦人</li>
+            <li>AI 百人導師團隊 發起人、BNI 大台南南區 執行董事</li>
+            <li>演講足跡遍及台灣、中國大陸、新加坡、馬來西亞</li>
+            <li>「大樹小講．無話不談」公益巡講，2013 年至今</li>
+          </ul>
+          <p>2026 年帶著「零基礎學 AI」從台南、嘉義、高雄一路講到金門，場場座無虛席。他的課只有一個原則：我們直接動手，而且只用手機；不是聽懂就好，是當天就做出一個屬於你的東西。</p>
+          <a class="more" href="https://event.bymyway.com/curated/coachwu/" target="_blank" rel="noopener">看大樹教練完整介紹 ↗</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sub" id="subsidy" aria-labelledby="sub-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">婦女再就業補助</p>
+      <div>
+        <h2 id="sub-h">學一技之長，<br>政府發你最高 3 萬。</h2>
+        <p class="intro">本課程配合勞動部「婦女再就業計畫」自主訓練獎勵辦理，一天 9:00–18:00 共 8 小時。想了解怎麼申請，請找佩佩或珊珊；表格看不懂沒關係，我們一欄一欄陪你填。</p>
+      </div>
+    </div>
+    <div class="sub-grid">
+      <div class="money">
+        <div class="row"><b>2<small>萬</small></b><div>上完 8 小時以上課程（課程送審通過），到就業中心辦求職登記後請領</div></div>
+        <div class="row"><b>1<small>萬</small></b><div>結訓後 180 天內就業、簽保母合約，或設立營業登記，三選一</div></div>
+        <p class="total">兩階段加起來，每人最高 <b>3 萬元</b></p>
+      </div>
+      <div>
+        <ul class="cond">
+          <li><span class="c">1</span><div><b>年滿 18 歲以上婦女</b><span>非在學中，沒有年齡上限。</span></div></li>
+          <li><span class="c">2</span><div><b>最近 180 天，沒有投保在企業，沒有加入「職災保險」</b><span>也就是離開公司職場滿半年。</span></div></li>
+          <li><span class="c">3</span><div><b>沒有擔任公司／商業登記負責人</b><span>名下沒有公司、營登。</span></div></li>
+        </ul>
+        <div class="ok" aria-label="這些人都可以參加">
+          <span>工會保</span><span>農保</span><span>漁保</span><span>無保</span><span>軍公教退休</span><span>勞保退休</span><span>全職媽媽</span><span>照顧家人離職</span>
+        </div>
+        <p class="fine">※ 實際規定與能否請領，以勞動部公告及承辦就業中心審核為準。不符合補助資格也歡迎報名上課。<br><a href="https://event.bymyway.com/curated/women-reepmployment/" target="_blank" rel="noopener">看完整補助說明與表單下載 ↗</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="edm" aria-labelledby="edm-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">EDM 下載</p>
+      <div>
+        <h2 id="edm-h">這兩張海報，<br>直接轉給姊妹。</h2>
+        <p class="intro">直式適合 LINE、Facebook、Instagram 限動，掃 QR Code 就回到這一頁報名；橫式適合貼文與簡報。</p>
+      </div>
+    </div>
+    <div class="edm-grid">
+      <div class="edm-card">
+        <img src="edm-v2-vertical.webp" alt="直式 EDM：上一天 AI 課，符合資格可申請 2 萬，12/30 高雄場、01/03 台南場" loading="lazy">
+        <div class="cap"><div><b>直式 EDM</b><span>1080 × 1920・限動與 LINE</span></div><a class="btn btn-primary" href="edm-v2-vertical.webp" download="婦女再就業_女性個人IP_直式EDM_v2.jpg">下載直式</a></div>
+      </div>
+      <div>
+        <div class="edm-card">
+          <img src="edm-v2-horizontal.webp" alt="橫式 EDM：高雄、台南兩場與兩位講師" loading="lazy">
+          <div class="cap"><div><b>橫式 EDM</b><span>1920 × 1080・貼文與簡報</span></div><a class="btn btn-primary" href="edm-v2-horizontal.webp" download="婦女再就業_女性個人IP_橫式EDM_v2.jpg">下載橫式</a></div>
+        </div>
+        <div class="share">
+          <p id="shareText">【婦女再就業課程・上完課可申請 2 萬】《女性個人 IP 打造與 AI 製作網頁和主題曲》12/30（三）高雄場、01/03（日）台南場（以登企業會議室，安通路四段46號），9:00–18:00 一天學完：施正益教你個人 IP 定位、用 Gemini 寫文案、作圖、做影片、經營平台；大樹教練帶你只用手機，做出自己的網頁和主題曲。零基礎可以來！想了解怎麼申請，找佩佩 0988-004-118、珊珊 0968-248-678，LINE @701ohlly。報名看這裡：</p>
+          <button class="btn btn-ghost" type="button" id="copyBtn">複製轉發文字</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq" aria-labelledby="faq-h" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">常見問題</p>
+      <div><h2 id="faq-h">報名前，你可能想問。</h2></div>
+    </div>
+    <details><summary>我完全不懂 AI，也不太會用電腦，可以來嗎？</summary><p>可以，這堂課就是為零基礎的人設計的。第二天全程只用手機，不用電腦、不用寫程式；老師一步一步帶，跟不上的地方現場有人協助。</p></details>
+    <details><summary>高雄場和台南場有什麼不同？兩場都要上嗎？</summary><p>兩場課程內容相同，選一場參加就好。12/30（三）在高雄、01/03（日）在台南，都是 9:00 到 18:00 一整天，一天就完成 8 小時課程。</p></details>
+    <details><summary>我不確定自己符不符合補助，可以先報名嗎？</summary><p>可以。報名後我們會主動聯絡你，幫你確認資格、協助填寫申請表；也可以直接找佩佩 0988-004-118 或珊珊 0968-248-678 問。也可以先到「婦女再就業補助」網頁做 30 秒快篩。</p></details>
+    <details><summary>上課要帶什麼？</summary><p>一支充飽電的手機（Android、iPhone 都可以）、行動電源，以及一個記得帳號密碼的 Google 帳號。要事先安裝的 App，報名後會透過官方 LINE 傳給你。</p></details>
+    <details><summary>上課時間和地點在哪裡？</summary><p>高雄場：12/30（星期三）9:00–18:00，地點確認中，公布後會通知已報名的學員。台南場：01/03（星期日）9:00–18:00，以登企業會議室（安通路四段46號）。</p></details>
+    <details><summary>做出來的網頁和歌，之後還能用嗎？</summary><p>可以。作品都存在你自己的手機和帳號裡，網頁有自己的網址，能傳給朋友、放在名片或社群上，主題曲也可以放進影片或當店裡的背景音樂。</p></details>
+  </div>
+</section>
+
+<section class="signup" id="signup" aria-labelledby="su-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">立即報名</p>
+      <div>
+        <h2 id="su-h">留下資料，<br>剩下的交給我們。</h2>
+        <p class="intro">送出後我們會主動聯絡你，確認上課資訊，並協助你完成補助申請表格。</p>
+      </div>
+    </div>
+    <div class="form-wrap">
+      <div class="form-side">
+        <h3>課程資訊</h3>
+        <dl>
+          <dt>課程名稱</dt><dd>女性個人 IP 打造與 AI 製作網頁和主題曲</dd>
+          <dt>高雄場・12/30（三）</dt><dd>9:00–18:00・地點確認中</dd>
+          <dt>台南場・01/03（日）</dt><dd>9:00–18:00・以登企業會議室<br>安通路四段46號</dd>
+          <dt>講師</dt><dd>施正益、大樹教練</dd>
+          <dt>想了解如何申請</dt><dd>佩佩 <a href="tel:0988004118">0988-004-118</a><br>珊珊 <a href="tel:0968248678">0968-248-678</a><br>LINE 官方帳號 <a href="https://line.me/R/ti/p/@701ohlly" target="_blank" rel="noopener">@701ohlly</a></dd>
+        </dl>
+      </div>
+
+      <form class="card" id="regForm" novalidate>
+        <div class="two">
+          <div class="f"><label for="fName">姓名 <span class="req">*</span></label><input type="text" id="fName" name="姓名" autocomplete="name" required aria-describedby="eName"><div class="err" id="eName">請填寫姓名</div></div>
+          <div class="f"><label for="fPhone">手機 <span class="req">*</span></label><input type="tel" id="fPhone" name="手機" autocomplete="tel" inputmode="tel" required aria-describedby="ePhone" placeholder="09xx-xxx-xxx"><div class="err" id="ePhone">請填寫正確的手機號碼</div></div>
+        </div>
+        <div class="two">
+          <div class="f"><label for="fLine">LINE ID（選填）</label><input type="text" id="fLine" name="LINE ID"></div>
+          <div class="f"><label for="fCounty">居住縣市 <span class="req">*</span></label>
+            <select id="fCounty" name="居住縣市" required aria-describedby="eCounty"><option value="">請選擇</option></select>
+            <div class="err" id="eCounty">請選擇居住縣市</div></div>
+        </div>
+        <div class="f"><label for="fIns">目前保險狀況</label>
+          <select id="fIns" name="保險狀況"><option value="">請選擇</option><option>無保</option><option>工會保</option><option>農保</option><option>漁保</option><option>軍公教退休</option><option>勞保退休</option><option>公司勞保（目前在職）</option><option>不確定</option></select></div>
+        <fieldset class="f"><legend>想參加的場次 <span class="req">*</span></legend>
+          <div class="opts">
+            <label><input type="radio" name="場次" value="12/30（三）高雄場" checked>12/30（三）高雄場</label>
+            <label><input type="radio" name="場次" value="01/03（日）台南場">01/03（日）台南場</label>
+          </div></fieldset>
+        <fieldset class="f"><legend>需要協助的事（可複選）</legend>
+          <div class="opts">
+            <label><input type="checkbox" name="需要協助" value="確認補助資格">確認補助資格</label>
+            <label><input type="checkbox" name="需要協助" value="幫我填申請表">幫我填申請表</label>
+            <label><input type="checkbox" name="需要協助" value="手機 App 安裝">手機 App 安裝</label>
+          </div></fieldset>
+        <div class="f"><label for="fMsg">想問的問題（選填）</label><textarea id="fMsg" name="想問的問題"></textarea></div>
+        <label class="agree"><input type="checkbox" id="fAgree" required>我同意提供以上資料，僅用於課程聯絡與協助辦理婦女再就業計畫相關申請。</label>
+        <div class="err" id="eAgree" style="margin:-14px 0 18px">請勾選同意，我們才能聯絡你</div>
+        <button class="btn btn-primary" type="submit" id="submitBtn" style="width:100%">送出報名</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><h4>想了解如何申請</h4><p>佩佩 <a href="tel:0988004118">0988-004-118</a></p><p>珊珊 <a href="tel:0968248678">0968-248-678</a></p><p>LINE 官方帳號 <a href="https://line.me/R/ti/p/@701ohlly" target="_blank" rel="noopener">@701ohlly</a></p></div>
+    <div><h4>補助諮詢</h4><p>台灣就業通免付費客服 <a href="tel:0800777888">0800-777-888</a></p><p><a href="https://event.bymyway.com/curated/women-reepmployment/" target="_blank" rel="noopener">婦女再就業補助說明 ↗</a></p></div>
+    <div><h4>講師</h4><p><a href="https://event.bymyway.com/curated/shi-zheng-yi/" target="_blank" rel="noopener">施正益 ↗</a></p><p><a href="https://event.bymyway.com/curated/coachwu/" target="_blank" rel="noopener">大樹教練 ↗</a></p><p>本網頁由 TAVA AI 製作</p></div>
+  </div>
+</footer>
+
+<a class="btn btn-primary fab" id="fab" href="#signup">我要報名</a>
+
+<div class="modal" id="doneModal" role="dialog" aria-modal="true" aria-labelledby="doneH">
+  <div class="modal-in">
+    <h3 id="doneH">報名資料已送出！</h3>
+    <p>最後一步：把報名訊息傳給我們，確認更快。</p>
+    <pre id="summary"></pre>
+    <a class="btn btn-line" id="lineBtn" href="#" target="_blank" rel="noopener">用 LINE 傳給我們</a>
+    <a class="btn btn-primary" id="smsBtn" href="#">用簡訊傳給我們</a>
+    <button class="btn btn-ghost" type="button" id="closeBtn">關閉</button>
+  </div>
+</div>
+
+<script>
+const API='https://event.bymyway.com/api/register';
+const SLUG='women-ip-ai-1230';
+const LINE_ID='@701ohlly';
+const SMS='0988004118';
+const COUNTIES=['臺北市','新北市','基隆市','宜蘭縣','花蓮縣','金門縣','連江縣','桃園市','新竹縣','新竹市','苗栗縣','臺中市','彰化縣','南投縣','雲林縣','嘉義縣','嘉義市','臺南市','高雄市','屏東縣','澎湖縣','臺東縣'];
+const sel=document.getElementById('fCounty');
+COUNTIES.forEach(c=>{const o=document.createElement('option');o.textContent=c;sel.appendChild(o)});
+
+const shareP=document.getElementById('shareText');
+const pageURL=location.href.split('#')[0];
+shareP.textContent+=pageURL;
+document.getElementById('copyBtn').addEventListener('click',e=>{
+  const t=shareP.textContent;
+  navigator.clipboard.writeText(t).then(()=>{e.target.textContent='已複製，貼到 LINE 就能轉發'}).catch(()=>prompt('請複製以下文字：',t));
+});
+
+const fab=document.getElementById('fab');
+addEventListener('scroll',()=>{const sg=document.getElementById('signup').offsetTop;fab.classList.toggle('show',scrollY>700&&scrollY<sg-500)},{passive:true});
+
+function setErr(id,input,bad){document.getElementById(id).classList.toggle('show',bad);if(input)input.setAttribute('aria-invalid',bad?'true':'false');return bad}
+const form=document.getElementById('regForm');
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  const name=document.getElementById('fName'),phone=document.getElementById('fPhone'),agree=document.getElementById('fAgree');
+  const p=phone.value.replace(/[^\d]/g,'');
+  const bad=[setErr('eName',name,!name.value.trim()),setErr('ePhone',phone,p.length<8),setErr('eCounty',sel,!sel.value),setErr('eAgree',null,!agree.checked)];
+  if(bad.some(Boolean)){const first=[name,phone,sel,agree][bad.indexOf(true)];first.focus();return}
+  const data={};new FormData(form).forEach((v,k)=>{v=String(v).trim();if(!v)return;data[k]=data[k]?data[k]+'、'+v:v});
+  data['送出時間']=new Date().toLocaleString('zh-TW');
+  const text='【報名】女性個人 IP 打造與 AI 製作網頁和主題曲\n'+Object.entries(data).map(([k,v])=>k+'：'+v).join('\n');
+  fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({slug:SLUG,name:data['姓名'],phone:data['手機'],company:data['場次']||'',note:text})}).catch(()=>{});
+  document.getElementById('summary').textContent=text;
+  document.getElementById('lineBtn').href='https://line.me/R/oaMessage/'+LINE_ID+'/?'+encodeURIComponent(text);
+  const sep=/iPhone|iPad|Mac/.test(navigator.userAgent)?'&':'?';
+  document.getElementById('smsBtn').href='sms:'+SMS+sep+'body='+encodeURIComponent(text);
+  document.getElementById('doneModal').classList.add('on');
+  document.getElementById('closeBtn').focus();
+  form.reset();
+});
+document.querySelectorAll('[data-session]').forEach(a=>a.addEventListener('click',()=>{const r=document.querySelector('input[name="場次"][value="'+a.dataset.session+'"]');if(r)r.checked=true}));
+document.getElementById('closeBtn').addEventListener('click',()=>document.getElementById('doneModal').classList.remove('on'));
+addEventListener('keydown',e=>{if(e.key==='Escape')document.getElementById('doneModal').classList.remove('on')});
+</script>
+</body>
+</html>

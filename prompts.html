@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>出圖指令清單｜女性個人 IP 打造課程網頁</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&family=Noto+Serif+TC:wght@900&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F6EFE4;color:#1D2626;font:400 20px/1.75 "Noto Sans TC",sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:60px 24px 100px}
+h1{font:900 clamp(34px,5vw,52px)/1.3 "Noto Serif TC",serif;margin:0 0 16px}
+.lead{color:#4A5452}
+.card{background:#FFF8EE;border:1.5px solid #1D2626;border-radius:16px;padding:26px;margin-top:28px}
+.card h2{font:900 28px/1.4 "Noto Serif TC",serif;margin:0 0 8px}
+.meta{display:grid;grid-template-columns:150px 1fr;gap:4px 14px;margin:12px 0 16px}
+.meta dt{font-weight:700;color:#A63D1B}.meta dd{margin:0}
+pre{white-space:pre-wrap;background:#fff;border:1px solid rgba(29,38,38,.2);border-radius:12px;padding:18px;font:400 20px/1.6 ui-monospace,Menlo,monospace;margin:0 0 14px}
+button{font:700 20px "Noto Sans TC",sans-serif;min-height:52px;padding:10px 24px;border-radius:999px;border:2px solid #1D2626;background:#1D2626;color:#fff;cursor:pointer}
+button.all{background:#D2552C;border-color:#D2552C}
+a{color:#A63D1B}
+@media(max-width:600px){.meta{grid-template-columns:1fr}}
+</style></head><body><div class="wrap">
+<h1>出圖指令清單</h1>
+<p class="lead">網頁和 EDM 目前用講師真人照片與排版完成，已經可以直接發布。想讓網頁更有氛圍，可以用下面 5 條指令另外出圖；圖片請照 ID 命名（例如 IMG-001.png）傳回來，我再幫你配回網頁。所有圖片都不要放文字，標題由網頁排版。</p>
+<p><button class="all" type="button" id="copyAll">一鍵複製全部指令</button>　<a href="index.html">回到報名網頁</a></p>
+<div id="list"></div>
+</div>
+<script>
+const items=[
+{id:'IMG-001',file:'IMG-001.png',where:'首頁主視覺（標題右側／背景）',ratio:'16:9',ref:'不需要',
+p:'Warm editorial photograph of a Taiwanese woman in her 40s sitting at a sunlit wooden kitchen table, smiling with quiet confidence while holding a smartphone, a notebook and a cup of tea beside her, soft morning light through linen curtains, cream and deep teal palette with a single persimmon-orange accent (a scarf or mug), shallow depth of field, natural skin texture, magazine cover mood, generous empty space on the left third for headline text, 16:9, no text, no logos, no watermark'},
+{id:'IMG-002',file:'IMG-002.png',where:'「為什麼是你」區塊',ratio:'3:2',ref:'不需要',
+p:'Documentary-style photograph of three Taiwanese women aged 35 to 60 in a bright community classroom, leaning together over smartphones and laughing, one pointing at the screen, warm daylight, cream walls, deep teal and soft orange clothing accents, candid and encouraging atmosphere, eye-level medium shot, natural colors, 3:2, no readable text on screens, no logos, no watermark'},
+{id:'IMG-003',file:'IMG-003.png',where:'DAY 1 課程（12/30 個人 IP 與 Gemini）',ratio:'4:3',ref:'不需要',
+p:'Overhead flat-lay photograph on a warm cream linen tablecloth: a smartphone showing a blurred colorful photo feed, printed photo prints, a handwritten notebook with abstract scribbles, a small camera, coffee cup, dried flowers, arranged in a loose editorial grid, soft diffused daylight, cream, deep teal and persimmon-orange palette, symbolizing personal branding and content creation, 4:3, no readable text, no logos, no watermark'},
+{id:'IMG-004',file:'IMG-004.png',where:'DAY 2 課程（01/03 手機做網頁與主題曲）',ratio:'4:3',ref:'不需要',
+p:'Close-up photograph of a middle-aged Taiwanese woman\'s hands holding a smartphone, wearing simple wired earphones, a faint glowing musical waveform drawn as soft light rising from the phone, warm evening living room bokeh in the background, cream and deep teal tones with a persimmon-orange glow, hopeful and creative mood, 4:3, no readable text, no app logos, no watermark'},
+{id:'IMG-005',file:'IMG-005.png',where:'「結業作品」唱片區塊（唱片封面）',ratio:'1:1',ref:'不需要',
+p:'Square vinyl record album cover artwork, mid-century modern collage style: paper-cut silhouette of a woman\'s profile facing right, overlapped with simple shapes of a sun, a smartphone outline and flowing sound waves, textured risograph print feel, limited palette of cream, deep teal #1F4F4A, persimmon orange #D2552C and muted gold, subtle paper grain, 1:1, no text, no letters, no logos'}
+];
+const list=document.getElementById('list');
+items.forEach(it=>{
+  const d=document.createElement('div');d.className='card';
+  d.innerHTML=`<h2>${it.id}</h2><dl class="meta"><dt>建議檔名</dt><dd>${it.file}</dd><dt>放在哪裡</dt><dd>${it.where}</dd><dt>比例</dt><dd>${it.ratio}</dd><dt>參考照片</dt><dd>${it.ref}</dd></dl><pre></pre><button type="button">複製這條</button>`;
+  d.querySelector('pre').textContent=it.p;
+  d.querySelector('button').onclick=e=>copy(it.p,e.target);
+  list.appendChild(d);
+});
+function copy(t,b){navigator.clipboard.writeText(t).then(()=>{b.textContent='已複製'}).catch(()=>prompt('請複製：',t))}
+document.getElementById('copyAll').onclick=e=>copy(items.map(i=>`${i.id}（${i.file}，${i.ratio}）\n${i.p}`).join('\n\n'),e.target);
+</script></body></html>
