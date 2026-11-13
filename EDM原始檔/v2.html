@@ -13,7 +13,7 @@
 .sub .acc{color:#C0441D}
 .chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 .chips span{background:#FFF8EE;border:3px solid #1D2626;border-radius:999px;font-weight:700;font-size:32px;padding:6px 22px;white-space:nowrap}
-.tix{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:30px}
+.tix{display:grid;grid-template-columns:.9fr 1.1fr;gap:24px;margin-top:30px}
 .tk{background:#FFF8EE;border:4px solid #1D2626;border-radius:26px;overflow:hidden}
 .tk .h{background:#1F4F4A;color:#F6EFE4;padding:16px 26px;display:flex;flex-direction:column}
 .tk.alt .h{background:#C0441D}
@@ -21,6 +21,10 @@
 .tk .h span{font-size:34px;font-weight:900;margin-top:4px}
 .tk .b{padding:18px 26px 22px;font-size:33px;line-height:1.45;border-top:4px dashed #1D2626}
 .tk .b strong{display:block;font-size:38px}
+.tk .b.lr{padding:14px 20px 16px;font-size:31px;line-height:1.38}
+.tk .b ol{list-style:none;counter-reset:n}
+.tk .b ol li{counter-increment:n;font-weight:700;white-space:nowrap}
+.tk .b ol li::before{content:counter(n)". ";color:#C0441D;font-weight:900}
 .people{display:flex;gap:26px;margin-top:34px;align-items:center}
 .pp{display:flex;align-items:center;gap:18px;flex:1}
 .pp img{width:200px;height:200px;flex:none;border-radius:50%;object-fit:cover;border:5px solid #FFF8EE;box-shadow:0 0 0 3px #1D2626;background:#111}
@@ -39,8 +43,8 @@
 <div class="note">符合資格者上完課可申請・自己可以留 1 萬</div>
 <div class="sub">《女性個人 IP 打造與<br><span class="acc">AI 製作網頁和主題曲</span>》</div>
 <div class="tix">
- <div class="tk"><div class="h"><b>12/30</b><span>週三・高雄場</span></div><div class="b"><strong>9:00 – 18:00</strong>地點確認中</div></div>
- <div class="tk alt"><div class="h"><b>01/03</b><span>週日・台南場</span></div><div class="b"><strong>9:00 – 18:00</strong>以登企業會議室<br>安通路四段46號</div></div>
+ <div class="tk"><div class="h"><b>12/30</b><span>週三・高雄場</span></div><div class="b"><strong>9:00 – 18:00</strong>高雄基督教浸信會<br>高雄市新興區<br>中正三路102號</div></div>
+ <div class="tk alt"><div class="h"><b>8 小時</b><span>一天學會 5 件事</span></div><div class="b lr"><ol><li>找到自己的 IP 定位</li><li>學會 Gemini</li><li>文案・製圖・影片</li><li>做出自己的網頁</li><li>寫自己的主題曲</li></ol></div></div>
 </div>
 <div class="people">
  <div class="pp"><img src="shi.jpg" style="object-position:40% 12%"><div><b>施正益</b><span>Google 第 10 級<br>在地嚮導</span></div></div>
